@@ -3,7 +3,7 @@ import os
 LINE = (
     "I swear it's the last one: a tiny package whose only job is warning me "
     "when the previous 400 packages — installed so I'd never write a date "
-    "parser — quietly stop being maintained."
+    "parser — quietly retire, one by one."
 )
 
 
